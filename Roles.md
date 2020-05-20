@@ -1,7 +1,7 @@
 You can find individual and specific usage on the individual READMEs of each role. This page will give an overview of what the role is doing.
 
-#Current roles: 
-- [external dependent roles](#External dependent roles)
+# Current roles: 
+- [External dependent roles](#External-dependent-roles) 
 - [config-lims-us3-users](#config-lims-us3-users) 
 - [config-lims-apache](#config-lims-apache) 
 - [config-lims-php](#config-lims-php)
@@ -9,6 +9,7 @@ You can find individual and specific usage on the individual READMEs of each rol
 - [config-lims-lims](#config-lims-lims)
 - [config-lims-slurm](#config-lims-slurm)
 - [config-lims-firewall](#config-lims-firewall)
+
 
 # External dependent roles
 - [geerlingguy.repo-epel](https://github.com/geerlingguy/ansible-role-repo-epel) 
