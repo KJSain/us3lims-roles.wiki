@@ -14,8 +14,10 @@ You can find individual and specific usage on the individual READMEs of each rol
 # External dependent roles
 - [geerlingguy.repo-epel](https://github.com/geerlingguy/ansible-role-repo-epel) 
   - installs epel on the server
+  - required by a number of roles 
 - [geerlingguy,cerbot](https://github.com/geerlingguy/ansible-role-certbot)
   - Does the certbot standalone setup when not using self-signed certificates
+  - required by the config-lims-apache role
 
 # config-lims-us3-users
 This role will:
