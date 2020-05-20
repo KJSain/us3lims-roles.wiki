@@ -2,6 +2,7 @@ You can find individual and specific usage on the individual READMEs of each rol
 
 # Current roles: 
 - [External dependent roles](#External-dependent-roles) 
+- [config-lims-admins](#config-lims-admins)
 - [config-lims-us3-users](#config-lims-us3-users) 
 - [config-lims-apache](#config-lims-apache) 
 - [config-lims-php](#config-lims-php)
@@ -18,6 +19,10 @@ You can find individual and specific usage on the individual READMEs of each rol
 - [geerlingguy,cerbot](https://github.com/geerlingguy/ansible-role-certbot)
   - Does the certbot standalone setup when not using self-signed certificates
   - required by the config-lims-apache role
+
+# config-lims-admins
+- Create the main us3 admin users: gegorbet, alexey and demeler
+- Adds their public ssh keys to authorized_keys
 
 # config-lims-us3-users
 This role will:
