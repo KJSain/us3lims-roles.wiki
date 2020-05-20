@@ -10,6 +10,11 @@ You can find individual and specific usage on the individual READMEs of each rol
 - [config-lims-slurm](#config-lims-slurm)
 - [config-lims-firewall](#config-lims-firewall)
 
+# External depedent roles
+- [geerlingguy.repo-epel](https://github.com/geerlingguy/ansible-role-repo-epel) 
+  - installs epel on the server
+- [geerlingguy,cerbot](https://github.com/geerlingguy/ansible-role-certbot)
+  - Does the certbot standalone setup when not using self-signed certificates
 
 # config-lims-us3-users
 This role will:
