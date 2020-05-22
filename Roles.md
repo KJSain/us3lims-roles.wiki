@@ -72,7 +72,7 @@ This role will:
   - [newlims](https://github.com/ehb54/us3lims_newinst) - $webroot/uslims/us3lims_newlims 
 - It templates each config.php.template from each repository with the appropriate values 
   - This is currently a manual process that requires me to copy the current repository config.php.template and rewrite it for ansible. I will try my best to keep this as up to date as changes come in for the varying repositories. 
-- Finally it changes permissions for the entire $webroot to the owership: `us3:php`
+- Finally it changes permissions for the entire $webroot to the owership: `us3:apache`
   - This is mostly because when issuing a git clone/pull it'll change ownership to root see [#51601](https://github.com/ansible/ansible/issues/51601)
 
 # config-lims-slurm 
