@@ -30,7 +30,7 @@ This role will:
 - Clone the the [mysql repository](https://github.com/ehb54/us3_sql) for us3 into the folder `/home/us3/lims/database/sql` 
 - Clone the [grid control repository](https://github.com/ehb54/us3lims_gridctl) into the folder `/home/us3/lims/bin`. 
 - Create cronjobs for gridctl 
-- Creates a systemd file for us3-listen
+- Creates a system daemon file for us3-listen. 
 
 # config-lims-apache 
 This role will: 
@@ -53,7 +53,7 @@ This role will:
 - Create a mariadb systemd override file for limits 
 - Set the initial root password for the database if not already set - **Initial run only**
 - Remove anon users - **Initial run only**
-- Create a set of databases and tables - **Initial run only **
+- Create a set of databases and tables - **Initial run only**
   - newus3 
     - Adds tables 
     - Adds default admins via a generated sql file
