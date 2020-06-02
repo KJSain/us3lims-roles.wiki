@@ -21,7 +21,7 @@ You can find individual and specific usage on the individual READMEs of each rol
   - required by the config-lims-apache role
 
 # config-lims-admins
-- Create the main us3 admin users: gegorbet, alexey and demeler
+- Create the main us3 admin users: gegorbet, alexey, ehb54 and demeler
 - Adds their public ssh keys to authorized_keys
 
 # config-lims-us3-users
@@ -29,6 +29,8 @@ This role will:
 - Create the us3 user on the system and some associated folders. 
 - Clone the the [mysql repository](https://github.com/ehb54/us3_sql) for us3 into the folder `/home/us3/lims/database/sql` 
 - Clone the [grid control repository](https://github.com/ehb54/us3lims_gridctl) into the folder `/home/us3/lims/bin`. 
+- Create cronjobs for gridctl 
+- Creates a systemd file for us3-listen
 
 # config-lims-apache 
 This role will: 
@@ -61,7 +63,8 @@ This role will:
   - us3_newuser
   - gfac
   - us3php 
-  - Note: The Role is set to [append privileges](https://docs.ansible.com/ansible/latest/modules/mysql_user_module.html#parameter-append_privs). 
+  - us3_notice
+  - Note: The Role is set to [append privileges](https://docs.ansible.com/ansible/latest/modules/mysql_user_module.html#parameter-append_privs). This is to prevent it from removing the permissions for the databases that are created post setup. [ A method to deal with this should be in the pipes ]
 - Configure ssl for the server 
   - Note: this currently uses the [Certs from ultrascan3's etc](https://github.com/ehb54/ultrascan3/tree/master/etc/mysql) to keep compatibility with [ultrascan3](https://github.com/ehb54/ultrascan3). 
 
@@ -82,6 +85,7 @@ This role will:
 - Compiles and builds the slurm source and installs it
 - Creates the slurm log dir and spool folder if not already there
 - Templates the slurm.conf
+- Checks for md5/sha1 if specified. 
 
 # config-lims-firewall
 - Opens up the firewall for select services, currently: 
